@@ -23,11 +23,6 @@ Note: If you would like to add/edit info about your company, please fill this [f
   * CV to recruitment@asset.com.eg
   * Glassdoor: https://www.glassdoor.com/Overview/Working-at-ASSET-Technology-Group-EI_IE806437.11,33.htm
   * Location: Cairo, Egypt
-* **BadrIT**
-  * Website; http://www.badrit.com/
-  * Jobs: http://www.badrit.com/join
-  * Glassdoor: http://bit.ly/2FhCWqf
-  * Location: Alexandria, Egypt
 * **Bakly Systems**
   * Website: https://baklysystems.com/
   * Facebook Page: https://www.facebook.com/baklysystems/
@@ -257,6 +252,11 @@ Note: If you would like to add/edit info about your company, please fill this [f
   * CV to career@robustastudio.com
   * Glassdoor: https://www.glassdoor.com/Overview/Working-at-Robusta-EI_IE940231.11,18.htm
   * Location: Cairo, Egypt
+* **Rubikal**
+  * Website: https://rubikal.com/
+  * Facebook Page:  https://www.facebook.com/rubikal.llc
+  * Linkedin: https://www.linkedin.com/company/rubikal_llc/
+  * Location: Alexandria, Egypt
 * **Smartera 3S**
   * Website: http://www.smartera3s.com/
   * Facebook Page: https://www.facebook.com/Smartera3S/
